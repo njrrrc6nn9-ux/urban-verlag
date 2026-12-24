@@ -40,4 +40,4 @@ var sx;im.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{pa
 document.addEventListener('click',function(e){var b=e.target.closest('.sh-copy');if(!b)return;var t=b.dataset.copy,old=b.dataset.l||b.textContent;b.dataset.l=old;
 function done(){b.textContent='Kopiert ✓';clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=old},2000)}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){if(fb(t))done()})}else if(fb(t))done();});})();
-</script></body></html>
+</script><script data-goatcounter="https://urbanverlag.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

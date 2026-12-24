@@ -12,4 +12,4 @@ arc.innerHTML='';list.slice().reverse().forEach(function(s){var a=document.creat
 document.getElementById('archwrap').hidden=list.length<2}
 fetch('geschichten.json').then(function(r){return r.json()}).then(function(d){list=d.slice().sort(function(a,b){return a.month<b.month?-1:a.month>b.month?1:0});if(!list.length)throw 0;render();window.addEventListener('hashchange',render)}).catch(function(){box.textContent='Die Geschichte konnte gerade nicht geladen werden. Bitte versuche es später noch einmal.'});
 })();
-</script></body></html>
+</script><script data-goatcounter="https://urbanverlag.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
